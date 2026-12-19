@@ -4345,8 +4345,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.dpm.api@1.0_vendor",
-    stem: "com.qualcomm.qti.dpm.api@1.0",
+    name: "com.qualcomm.qti.dpm.api@1.0",
     owner: "sony",
     strip: {
         none: true,
@@ -21631,7 +21630,8 @@ prebuilt_rfsa {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.dpm.api@1.0",
+    name: "com.qualcomm.qti.dpm.api@1.0_system_ext",
+    stem: "com.qualcomm.qti.dpm.api@1.0",
     owner: "sony",
     strip: {
         none: true,
@@ -21879,7 +21879,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdpmctmgr",
+    name: "libdpmctmgr_system_ext",
+    stem: "libdpmctmgr",
     owner: "sony",
     strip: {
         none: true,
@@ -21909,7 +21910,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdpmfdmgr",
+    name: "libdpmfdmgr_system_ext",
+    stem: "libdpmfdmgr",
     owner: "sony",
     strip: {
         none: true,
@@ -21972,7 +21974,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdpmtcm",
+    name: "libdpmtcm_system_ext",
+    stem: "libdpmtcm",
     owner: "sony",
     strip: {
         none: true,
@@ -22675,7 +22678,7 @@ cc_prebuilt_library_shared {
                 "libmedia_helper",
                 "libaudioclient",
                 "libaudiobase",
-                "libaudiofoundation",
+                "libaudiofoundation_system",
                 "audioclient-types-aidl-cpp",
                 "android.media.audio.common.types-V6-cpp",
                 "libwfdmmsrc_system",
@@ -27197,7 +27200,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dpmd",
+    name: "dpmd_system_ext",
+    stem: "dpmd",
     owner: "sony",
     target: {
         android_arm64: {
@@ -27301,7 +27305,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "tcmd",
+    name: "tcmd_system_ext",
+    stem: "tcmd",
     owner: "sony",
     target: {
         android_arm64: {

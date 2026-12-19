@@ -594,7 +594,7 @@ PRODUCT_PACKAGES += \
     com.qualcomm.mcx.distortionmapper \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.policy.mfl \
-    com.qualcomm.qti.dpm.api@1.0_vendor \
+    com.qualcomm.qti.dpm.api@1.0 \
     com.qualcomm.qti.mcx.usecase.extension \
     deviceInfoServiceModuleNr \
     eglSubDriverAndroid \
@@ -1179,7 +1179,7 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libQnnHtpV73Skel_so \
     vendor_lib_rfsa_adsp_libarc_htp_driver_skel_so \
     vendor_lib_rfsa_adsp_libdsp_streamer_binning_so \
-    com.qualcomm.qti.dpm.api@1.0 \
+    com.qualcomm.qti.dpm.api@1.0_system_ext \
     lib-imsvideocodec \
     lib-imsvt \
     lib-imsvtextutils \
@@ -1187,10 +1187,10 @@ PRODUCT_PACKAGES += \
     libSurfaceUtil_jni \
     libdiag_system \
     libdiagatbparser_system \
-    libdpmctmgr \
-    libdpmfdmgr \
+    libdpmctmgr_system_ext \
+    libdpmfdmgr_system_ext \
     libdpmframework \
-    libdpmtcm \
+    libdpmtcm_system_ext \
     libimsmedia_jni \
     libmmosal \
     libmmparser_lite \
@@ -1437,10 +1437,10 @@ PRODUCT_PACKAGES += \
     wifidisplayhalservice \
     xtra-daemon \
     xtwifi-client \
-    dpmd \
+    dpmd_system_ext \
     imsvtdaemon \
     qccsyshal_aidl-service \
-    tcmd \
+    tcmd_system_ext \
     wfdservice64 \
     taimport_vendor
 
