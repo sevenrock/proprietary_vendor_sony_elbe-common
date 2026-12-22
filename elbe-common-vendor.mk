@@ -613,9 +613,6 @@ PRODUCT_PACKAGES += \
     camera.qcom \
     com.qti.chi.override \
     libEseUtils \
-    libaudiocorehal.default \
-    libaudiocorehal.qti \
-    libaudioeffecthal.qti \
     libqtigatekeeper \
     mbedtls_qti \
     vendor.qti.hardware.bluetooth_sar@aidl-impl \
@@ -694,8 +691,7 @@ PRODUCT_PACKAGES += \
     libarcsoft_superportrait \
     libarcsoft_video_hdr \
     libaudio_log_utils \
-    libaudioplatformconverter.qti \
-    libaudioserviceexampleimpl \
+    libaudioserviceexampleimpl_vendor \
     libbatching \
     libbitmlenginev2 \
     libbluetooth_audio_session_aidl_qti \
